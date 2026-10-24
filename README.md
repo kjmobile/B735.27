@@ -1,0 +1,17 @@
+# BA 735 · Statistical Learning for Research (2027) — lab notebooks
+
+Each week has two notebooks with the same data, the same models and the same numbers as the slides:
+
+- **Full**: loads the data, draws every figure in code, fits every model.
+- **Short**: only the model lines; the figures are shown as images.
+
+Click a button to open the notebook in Google Colab (sign in with a Google account; no installation needed), then run the cells from top to bottom.
+The data are read from the course data repository by URL, so nothing has to be downloaded. To keep your own copy, use *File → Save a copy in Drive*.
+
+| Week | Topic | Full notebook | Short notebook | Files |
+|---|---|---|---|---|
+| 1 | Regression as a Research Tool | <a href="https://colab.research.google.com/github/kjmobile/B735.27/blob/main/01_regression/BA735%20W01%20Regression%20-%20Lab_all.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> | <a href="https://colab.research.google.com/github/kjmobile/B735.27/blob/main/01_regression/BA735%20W01%20Regression%20-%20Lab_sim.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> | [folder](01_regression/) |
+| 2 | Classification and Marginal Effects | <a href="https://colab.research.google.com/github/kjmobile/B735.27/blob/main/02_classification/BA735%20W02%20Classification%20-%20Lab_all.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> | <a href="https://colab.research.google.com/github/kjmobile/B735.27/blob/main/02_classification/BA735%20W02%20Classification%20-%20Lab_sim.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> | [folder](02_classification/) |
+| 3 | Resampling and Validation | <a href="https://colab.research.google.com/github/kjmobile/B735.27/blob/main/03_validation/BA735%20W03%20Validation%20-%20Lab_all.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> | <a href="https://colab.research.google.com/github/kjmobile/B735.27/blob/main/03_validation/BA735%20W03%20Validation%20-%20Lab_sim.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> | [folder](03_validation/) |
+| 4 | Model Selection and Regularization | <a href="https://colab.research.google.com/github/kjmobile/B735.27/blob/main/04_regularization/BA735%20W04%20Regularization%20-%20Lab_all.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> | <a href="https://colab.research.google.com/github/kjmobile/B735.27/blob/main/04_regularization/BA735%20W04%20Regularization%20-%20Lab_sim.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> | [folder](04_regularization/) |
+| 5 | Trees and Ensembles | <a href="https://colab.research.google.com/github/kjmobile/B735.27/blob/main/05_trees/BA735%20W05%20Trees%20-%20Lab_all.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> | <a href="https://colab.research.google.com/github/kjmobile/B735.27/blob/main/05_trees/BA735%20W05%20Trees%20-%20Lab_sim.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> | [folder](05_trees/) |
