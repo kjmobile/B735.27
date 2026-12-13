@@ -1,0 +1,4 @@
+# Week 13 (neural networks) only: Keras running on PyTorch. Large download (PyTorch).
+# Install after requirements.txt:  pip install -r requirements-nn.txt
+keras==3.15.1
+torch==2.14.1
